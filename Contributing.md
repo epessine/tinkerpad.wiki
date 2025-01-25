@@ -65,7 +65,7 @@ Have an idea for a new feature? Open an discussion and describe your idea. We’
 
 2. Make your changes and commit them with clear, descriptive messages.  
    ```bash
-   git commit -m "Add: New feature for saving snippets"
+   git commit -m "feat: create feature for saving snippets"
    ```
 
 3. Push your changes to your forked repository.  
