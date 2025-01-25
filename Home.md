@@ -31,3 +31,25 @@ Works seamlessly with **Laravel**, **WordPress**, **Symfony**, and more. No matt
 
 ### 💾 **Save Your Favorites**
 Found a snippet you love? Save it for later! Tinkerpad lets you store your **favorite code snippets** and keeps a **history of up to 100 runs** so you can always go back.
+
+---
+
+## Join the Community 🌟
+
+Tinkerpad is **open-source**, and we’d love for you to be part of its journey! Whether you want to report a bug, suggest a feature, or submit a pull request, your contributions are welcome. Check out the [Contributing Guide](https://github.com/epessine/tinkerpad/wiki/Contributing) to learn how you can help make Tinkerpad even better.
+
+---
+
+## License 📜
+
+Tinkerpad is proudly open-source and licensed under the [GPL-3.0 License](https://github.com/epessine/tinkerpad/blob/main/LICENSE). Feel free to use, modify, and share it!
+
+---
+
+## Got Questions or Feedback? 💬
+
+We’re all ears! If you have any questions, ideas, or just want to say hi, open an issue on the [GitHub Issues page](https://github.com/epessine/tinkerpad/issues). We’re here to help and can’t wait to hear from you.
+
+---
+
+Happy coding with Tinkerpad! Let’s build something amazing together! 🚀✨
