@@ -1,6 +1,6 @@
 # Installation Guide
 
-Welcome to Tinkerpad! This guide will walk you through the steps to download and install Tinkerpad on your machine. Currently, Tinkerpad is available for **MacOS**, with **Linux support coming soon**. Unfortunately, a Windows release is not planned at this time.
+Welcome to Tinkerpad! This guide will walk you through the steps to download and install Tinkerpad on your machine. Currently, Tinkerpad is available for **MacOS** and **Linux**. Unfortunately, a Windows release is not planned at this time.
 
 ---
 
@@ -25,10 +25,12 @@ Welcome to Tinkerpad! This guide will walk you through the steps to download and
 
 ---
 
-## Install on Linux (Coming Soon)
+## Install on Linux
 
-Linux support is currently in development and will be available soon! Keep an eye on the [Releases section](https://github.com/epessine/tinkerpad/releases) for updates.
-
+ 1. **Install the `.deb` file**:  
+    Locate the downloaded `.deb` file and [follow instructions](https://help.ubuntu.com/kubuntu/desktopguide/C/manual-install.html) to install.
+ 2. or **Run the `.AppImage` file**:  
+    Locate the downloaded `.AppImage` file and make it executable before [running it](https://discourse.appimage.org/t/how-to-run-an-appimage/80).
 ---
 
 ## Verify Installation
